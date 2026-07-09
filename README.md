@@ -1,4 +1,8 @@
-[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:FF0080&height=200&section=header&text=Abiha%20Jammalik&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=55&descSize=20)](https://github.com/abihaajammalik)
+[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:FF0080&height=200&section=header&text=Abiha%20Ajam%20Malik&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full%20Stack%20Developer&descAlignY=50&descSize=18)](https://github.com/abihaajammalik)
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=FF0080&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Building+real-world+web+apps;Always+learning+something+new" alt="Typing SVG" />
+</p>
 
 ## About Me
 
